@@ -1,0 +1,6 @@
+{
+  "name": "Scholaris — Enterprise AI Learning Management System",
+  "description": "Multi-tenant, AI-powered enterprise Learning Management System and School/College ERP featuring role-based access control, MongoDB Atlas Vector Search RAG, Gemini AI agents, real-time Socket.IO classrooms, and comprehensive academic operations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
